@@ -76,3 +76,21 @@ $ docker ps
 ```
 $ docker ps -a
 ```
+- To view the latest container you created, pass it the -l switch:
+```
+$ docker ps -l
+```
+- To start a stopped container
+```
+$ docker start container_id or name
+```
+- To stop a container
+```
+$ docker stop container_id or name
+```
+- To remove a container
+```
+$ docker rm container_id or name
+```
+
+
