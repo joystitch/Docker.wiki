@@ -68,4 +68,11 @@ $ docker run -it ubuntu
 Ctrl+ D or exit
 ```
 # Managing Docker Containers  
-
+- After using Docker for a while, you'll have many active (running) and inactive containers on your computer. To view the active ones, use:
+```
+$ docker ps
+```
+- To view all containers — active and inactive — run docker ps with the -a switch:
+```
+$ docker ps -a
+```
