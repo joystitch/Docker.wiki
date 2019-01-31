@@ -80,9 +80,9 @@ $ docker ps -a
 ```
 $ docker ps -l
 ```
-- To start a stopped container
+- To start a stopped container  
 ```
-$ docker start container_id or name
+$ docker start container_id or name   docker start -i 77deb27bee06
 ```
 - To stop a container
 ```
