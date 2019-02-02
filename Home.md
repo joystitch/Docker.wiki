@@ -92,6 +92,17 @@ $ docker stop container_id or name
 ```
 $ docker rm container_id or name
 ```
+# Committing Changes in a Container to a Docker Image
+-  commit the changes to a new Docker image
+```
+$ docker commit -m "What did you do to the image" -a "Author Name" container-id repository/new_image_name
+```
+For example:
+```
+$ docker commit -m "added node.js" -a "sammy" d9b100f2f636 sammy/ubuntu-nodejs
+```
+# Pushing Docker Images to a Docker Repository
+Refer to the URL
 
 # Installing Harbor
 Reference: https://github.com/goharbor/harbor/blob/master/docs/installation_guide.md
