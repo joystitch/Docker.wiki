@@ -95,7 +95,7 @@ $ docker rm container_id or name
 
 # Installing Harbor
 Reference: https://github.com/goharbor/harbor/blob/master/docs/installation_guide.md
-- Download the installer
+- Download the installer  
 Online Installer:
 ```
  $ tar xvf harbor-online-installer-<version>.tgz
