@@ -93,4 +93,8 @@ $ docker stop container_id or name
 $ docker rm container_id or name
 ```
 
-
+# Installing Harbor
+- Install docker-compose
+```
+sudo apt install docker-compose
+```
