@@ -94,7 +94,19 @@ $ docker rm container_id or name
 ```
 
 # Installing Harbor
+Reference: https://github.com/goharbor/harbor/blob/master/docs/installation_guide.md
+- Download the installer
+Online Installer:
+```
+ $ tar xvf harbor-online-installer-<version>.tgz
+```
+Offline Installer:
+```
+$ tar xvf harbor-offline-installer-<version>.tgz
+```
 - Install docker-compose
 ```
 sudo apt install docker-compose
 ```
+- Configure harbor.cfg;
+Please refer to the URL
